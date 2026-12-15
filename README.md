@@ -20,14 +20,6 @@ I write what I learn on the floor at **[rootshift](https://blog.rootshift.dev)**
 | [perl_DBD-DB2#22](https://github.com/ibmdb/perl_DBD-DB2/pull/22) | Declare DBI as a configure/runtime prerequisite | PR open |
 | [rootshift](https://blog.rootshift.dev) | Tech blog: infra troubleshooting, K8s/ELK, side projects | Live |
 
-#### 📝 Recent writing
-
-<!-- BLOG-POST-LIST:START -->
-- [LLM 트레이딩봇이 -19.5%를 낸 뒤, 판단을 빼고 규칙만 남긴 그리드봇을 만들었다](https://blog.rootshift.dev/posts/grid-bot-from-llm-losses/)
-<!-- BLOG-POST-LIST:END -->
-
-<br>
-
 #### Stack
 
 **Production** ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![AIX](https://img.shields.io/badge/AIX-052FAD?style=flat-square&logo=ibm&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![Juniper](https://img.shields.io/badge/Juniper-84B135?style=flat-square&logo=junipernetworks&logoColor=white)
@@ -43,23 +35,3 @@ I write what I learn on the floor at **[rootshift](https://blog.rootshift.dev)**
 [![Blog](https://img.shields.io/badge/Blog-rootshift-4CAF50?style=flat-square&logo=jekyll&logoColor=white)](https://blog.rootshift.dev)
 [![Email](https://img.shields.io/badge/Email-miles@rootshift.dev-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:miles@rootshift.dev)
 
-<!--
-Optional: auto-update "Recent writing" from the blog feed.
-Add .github/workflows/blog-posts.yml to jongvvon/jongvvon:
-
-name: Latest blog posts
-on:
-  schedule: [{ cron: "0 0 * * *" }]
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  update:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: gautamkrishnar/blog-post-workflow@v1
-        with:
-          feed_list: "https://blog.rootshift.dev/feed.xml"
-          max_post_count: 5
--->
