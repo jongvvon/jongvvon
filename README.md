@@ -4,20 +4,28 @@ Infrastructure engineer running 24/7 production systems (500+ servers, 10+ datab
 I write what I learn on the floor at **[rootshift](https://blog.rootshift.dev)** (Korean).
 
 - 🛠 Day to day: Linux · AIX · Windows servers, Cisco/Juniper, VMware, Oracle · Db2 · PostgreSQL · MSSQL · Informix · Elasticsearch
-- 🌱 Contributing upstream to the tools I use at work: Ansible PostgreSQL collection, IBM Db2 drivers
+- 🌱 Contributing upstream to the tools I use at work: Ansible PostgreSQL collection, IBM Db2 drivers, DBeaver
 - 📈 Building a rule-based crypto grid bot with walk-forward backtesting (Python, stdlib only)
 - 🏅 Rolled out an IPSec policy change across 250 servers, solo
 
 <br>
 
-#### 🔨 In progress
+#### 🌱 Open source
+
+| PR | What it does | Status |
+|---|---|---|
+| [dbeaver#43482](https://github.com/dbeaver/dbeaver/pull/43482) | Db2 LUW: add "Change password" to the connection menu, reusing the JCC driver call | ✅ Merged |
+| [python-ibmdb#1098](https://github.com/ibmdb/python-ibmdb/pull/1098) | Restore autocommit in `Cursor.executemany` when the batch fails | ✅ Merged |
+| [community.postgresql#1088](https://github.com/ansible-collections/community.postgresql/pull/1088) | `postgresql_privs`: accept a list of schemas, with integration tests | ✅ Merged |
+| [community.postgresql#1092](https://github.com/ansible-collections/community.postgresql/pull/1092) | `postgresql_sequence`: add the `comment` argument | In review |
+| [community.postgresql#1090](https://github.com/ansible-collections/community.postgresql/pull/1090) | `postgresql_db`: check the pg_dump version before a restore | In review |
+| [perl_DBD-DB2#22](https://github.com/ibmdb/perl_DBD-DB2/pull/22) | Declare DBI as a configure/runtime prerequisite | PR open |
+
+#### 🔨 Side projects
 
 | Project | What it is | Status |
 |---|---|---|
 | **grid-bot** | Upbit KRW spot grid bot. Deterministic risk engine, conservative fill model, walk-forward validation across BTC/ETH (no LLM in the trading loop) | v0.4.1 · backtest → shadow |
-| [community.postgresql#1088](https://github.com/ansible-collections/community.postgresql/pull/1088) | `postgresql_privs`: accept a list of schemas, with integration tests | PR open |
-| [python-ibmdb#1098](https://github.com/ibmdb/python-ibmdb/pull/1098) | Restore autocommit in `Cursor.executemany` when the batch fails | PR open |
-| [perl_DBD-DB2#22](https://github.com/ibmdb/perl_DBD-DB2/pull/22) | Declare DBI as a configure/runtime prerequisite | PR open |
 | [rootshift](https://blog.rootshift.dev) | Tech blog: infra troubleshooting, K8s/ELK, side projects | Live |
 
 #### Stack
